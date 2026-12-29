@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Digital CV - ATS Analysis</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+html, body { height: 100%; }
+body { background-color: #f5f5f5; zoom: 0.8; display: flex; flex-direction: column; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 20px 80px; background-color: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05); flex-shrink: 0; }
+header .logo img { height: 40px; }
+header nav { display: flex; gap: 20px; align-items: center; }
+header nav a { text-decoration: none; color: #111; font-weight: 500; }
+main { max-width: 600px; margin: 80px auto; text-align: center; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; }
+.main-box { background-color: #fff; padding: 40px; border-radius: 15px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); }
+h1 { font-size: 32px; font-weight: bold; margin-bottom: 40px; }
+.input-file-wrapper { display: flex; justify-content: center; margin: 15px 0; }
+input[type="file"] { width: 80%; max-width: 400px; padding: 10px; border-radius: 6px; border: 1px solid #9b59b6; }
+.score { font-size: 32px; font-weight: bold; margin: 20px 0 10px; }
+.feedback { margin-top: 10px; font-size: 14px; color: #333; }
+.feedback span { display: flex; align-items: center; gap: 5px; margin: 5px 0; }
+.feedback img { width: 25px; height: 25px; }
+button { padding: 10px 24px; border-radius: 6px; border: 1px solid #9b59b6; background-color: #fff; color: #9b59b6; cursor: pointer; margin: 15px; }
+footer { display: flex; justify-content: space-between; align-items: center; padding: 25px 80px; font-size: 14px; color: #666; margin-top: 0; flex-shrink: 0; }
+</style>
+</head>
+<body>
+<header>
+    <div class="logo"><img src="icons/logo.png" alt="Logo"></div>
+    <nav>
+        <a href="#">CV Templates</a>
+        <a href="#">Job Matching</a>
+        <a href="#">Career Road Map</a>
+        <a href="#">Why ATS?</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+<main>
+    <div class="main-box">
+        <h1>ATS analysis</h1>
+        <p><strong>Skills and Specialties</strong></p>
+        <div class="input-file-wrapper">
+            <input type="file" accept=".pdf,.doc,.docx" onchange="calculateScore(this)">
+        </div>
+        <p class="score" id="scoreDisplay">Score<br>0</p>
+        <div class="feedback">
+            <span><img src="icons/recommendation.png" alt="Recommendation"> Recommendations</span>
+            <span><img src="icons/strength.png" alt="Strength"> Strengths</span>
+            <span><img src="icons/error.png" alt="Error"> Error</span>
+        </div>
+        <div>
+            <button>Back</button>
+            <button>Next</button>
+        </div>
+    </div>
+</main>
+<footer>
+    <p>Terms & Conditions</p>
+    <p>© Copyright 2025, All Rights Reserved</p>
+</footer>
+<script>
+function calculateScore(input) {
+    const scoreDisplay = document.getElementById('scoreDisplay');
+    // Placeholder logic: assign a random score for now
+    // Replace this with your criteria-based calculation later
+    const score = Math.floor(Math.random() * 101);
+    scoreDisplay.innerHTML = 'Score<br>' + score;
+}
+</script>
+</body>
+</html>
